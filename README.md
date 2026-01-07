@@ -1,0 +1,2 @@
+# Open-itttt
+&lt;!DOCTYPE html> &lt;html lang="en"> &lt;head> &lt;meta charset="UTF-8">  &lt;/style> &lt;/head>  &lt;body>  &lt;div class="invite" id="inviteText">&lt;/div> &lt;script> let text = "Hey divass🤍 you’re invited to my birthday on 16 May. Please tell me about three days before if you’re coming. I really hope you can make it, it would mean a lot to me";&lt;/script>  &lt;/body> &lt;/html>
